@@ -86,7 +86,7 @@ movie-rental-platform/
 ### Installation Steps
 1. Clone the repository
 ```bash
-git clone https://github.com/Iron-voldy/movie-rental-platform.git
+git clone https://github.com/nethuli-dev/movie-rental-platform.git
 ```
 
 2. Build the project

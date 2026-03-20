@@ -1,0 +1,7 @@
+target/
+logs/
+temp/
+work/
+node_modules/
+.DS_Store
+.idea/
